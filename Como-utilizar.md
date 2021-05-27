@@ -1,0 +1,1 @@
+Para utilizar a "aplicação", bastará abrir o ficheiro Main e funcionar a partir daí consoante os objetos já lá especificados.
